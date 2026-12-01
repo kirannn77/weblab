@@ -1,0 +1,34 @@
+
+<?php
+echo "<h2>Student Registration Form</h2>";
+
+if(isset($_POST['submit']))
+{
+    $name = $_POST['name'];
+    $age = $_POST['age'];
+    $course = $_POST['course'];
+    $email = $_POST['email'];
+
+    echo "<h3>Registration Successful!</h3>";
+    echo "Name: $name <br>";
+    echo "Age: $age <br>";
+    echo "Course: $course <br>";
+    echo "Email: $email";
+}
+else
+{
+    echo "<form method='post'>";
+
+    echo "Name: <input type='text' name='name'><br><br>";
+
+    echo "Age: <input type='number' name='age'><br><br>";
+
+    echo "Course: <input type='text' name='course'><br><br>";
+
+    echo "Email: <input type='email' name='email'><br><br>";
+
+    echo "<input type='submit' name='submit' value='Register'>";
+
+    echo "</form>";
+}
+?>
